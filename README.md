@@ -15,7 +15,8 @@ The final model is structured around key business processes with separate Fact a
 - **Dedicated Measure Table**: `_measures` for clean DAX organization.
 
 ##  Data Model Visualization
-![Star Schema Data Model](<img width="1240" height="459" alt="image" src="https://github.com/user-attachments/assets/1891d77f-e9d9-4233-9965-e0c27c143f52" />
+![Star Schema Data Model](<img width="1240" height="459" alt="image" src="https://github.com/user-attachments/assets/75d1a6e6-61d9-4e0e-9f5e-bc7a2d2e44ee" />
+
 )
 
 ## 📂 Files Included
